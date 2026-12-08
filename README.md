@@ -2,7 +2,7 @@
 Proyecto académico UCATEBA. Imágenes SVG originales ilustrativas; precios y negocio ficticios.
 
 ## Local
-Abre la carpeta en VS Code y usa Live Server en index.html, o ejecuta `python -m http.server 8000` y visita http://localhost:8000.
+Abre la carpeta en VS Code y usa Live Server en index.html, o ejecuta `(https://johanfm0817.github.io/autorepuestos-premium/)` y visita http://localhost:8000.https://johanfm0817.github.io/autorepuestos-premium/
 
 ## GitHub Pages
 Crea un repositorio público autorepuestos-premium, sube el contenido de esta carpeta a la raíz, Settings > Pages > Deploy from a branch > main > / (root) > Save. Abre el enlace publicado y verifica las cuatro páginas.
