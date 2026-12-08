@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo>
+  <producto id="P01">
+    <nombre>Filtro de aceite</nombre>
+    <categoria>Motor</categoria>
+    <precio>650</precio>
+    <descripcion>Retiene impurezas del lubricante.</descripcion>
+    <imagen>assets/filter.jpg</imagen>
+  </producto>
+  <producto id="P02">
+    <nombre>Pastillas de freno</nombre>
+    <categoria>Frenos</categoria>
+    <precio>1850</precio>
+    <descripcion>Juego de pastillas para frenado seguro.</descripcion>
+    <imagen>assets/pads.jpg</imagen>
+  </producto>
+  <producto id="P03">
+    <nombre>Disco de freno</nombre>
+    <categoria>Frenos</categoria>
+    <precio>3200</precio>
+    <descripcion>Disco ventilado de reemplazo.</descripcion>
+    <imagen>assets/disc.jpg</imagen>
+  </producto>
+  <producto id="P04">
+    <nombre>Bujía de encendido</nombre>
+    <categoria>Motor</categoria>
+    <precio>450</precio>
+    <descripcion>Encendido eficiente del motor.</descripcion>
+    <imagen>assets/plug.jpg</imagen>
+  </producto>
+  <producto id="P05">
+    <nombre>Amortiguador</nombre>
+    <categoria>Suspensión</categoria>
+    <precio>3900</precio>
+    <descripcion>Control de vibraciones y estabilidad.</descripcion>
+    <imagen>assets/shock.jpg</imagen>
+  </producto>
+  <producto id="P06">
+    <nombre>Batería 12 V</nombre>
+    <categoria>Eléctrico</categoria>
+    <precio>5900</precio>
+    <descripcion>Energía para el arranque.</descripcion>
+    <imagen>assets/battery.jpg</imagen>
+  </producto>
+  <producto id="P07">
+    <nombre>Filtro de aire</nombre>
+    <categoria>Motor</categoria>
+    <precio>850</precio>
+    <descripcion>Protección contra polvo y partículas.</descripcion>
+    <imagen>assets/air.jpg</imagen>
+  </producto>
+  <producto id="P08">
+    <nombre>Correa de accesorios</nombre>
+    <categoria>Motor</categoria>
+    <precio>1200</precio>
+    <descripcion>Transmisión de movimiento a accesorios.</descripcion>
+    <imagen>assets/belt.jpg</imagen>
+  </producto>
+</catalogo>

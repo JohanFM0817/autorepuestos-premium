@@ -1,0 +1,8 @@
+<!ELEMENT catalogo (producto+) >
+<!ELEMENT producto (nombre,categoria,precio,descripcion,imagen)>
+<!ATTLIST producto id ID #REQUIRED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>
